@@ -1,0 +1,60 @@
+# Privacy Policy for Expense Tracker
+
+**Effective Date:** December 29, 2026
+**App:** Expense Tracker (`com.m3grey.expensetracker`)
+**Developer:** m3grey
+**Contact:** [SUPPORT_EMAIL]
+
+This Privacy Policy explains how [DEVELOPER_NAME] ("we", "us", or "our") handles information when you use the Expense Tracker mobile application (the "App").
+
+## 1. Local-First Design
+Expense Tracker is designed to work locally on your device without requiring registration, an account, or bank logins. We do **not** operate our own backend servers, and we do **not** collect, view, sell, or store your personal financial records (transactions, account balances, budgets, categories, recurring rules, or notes).
+
+## 2. Information Stored Locally on Your Device
+All data you enter into the App is stored locally on your device using platform storage mechanisms:
+- **Financial & App Data:** Transactions, accounts, balances, categories, budgets, recurring rules, pinned templates, and app preferences (such as language, theme, and haptic settings) are saved locally in the App's sandboxed storage (`AsyncStorage` on mobile devices). While isolated by your operating system's app sandbox, this data is **not** separately encrypted by an app-level database key derived from your PIN.
+- **App Lock (PIN & Biometrics):** On iOS and Android, your 4-digit PIN is stored using platform-secure storage (`expo-secure-store` — Keychain / Keystore) to restrict access to the App's user interface. If a web version is used, a less secure browser-based fallback may apply. Optional biometric unlock (Face ID / fingerprint) is processed solely by your operating system; the App never reads, collects, or stores biometric data.
+- **Android Auto Backup:** On Android, system-level automatic backup (`allowBackup`) is disabled in the App configuration to keep financial records strictly local unless you manually export them.
+
+## 3. Device Permissions
+- **Vibration (`VIBRATE` on Android):** Used solely for optional haptic feedback when tapping controls.
+- **Face ID / Biometrics (iOS / Android):** Used only if you enable biometric unlock to open the App.
+
+## 4. Manual Exports and Backups
+You may choose to export your data as a **JSON backup** or **CSV file** using your device's system share sheet.
+- Exported JSON and CSV files are **unencrypted** and contain your financial entries.
+- Export only occurs when you explicitly trigger it. Once a file is saved or shared outside the App (for example, to cloud storage, email, or messaging apps), its privacy and security depend on the destination service and your own device security.
+
+## 5. Third-Party Services & Network Requests
+Although we do not maintain our own servers for your financial data, the App interacts with the following third-party services:
+
+### a. Currency Exchange Rates (Open ER API)
+To convert currencies and display exchange rates, the App periodically requests public rate data from `open.er-api.com`. No transactions, balances, account names, or user identifiers are sent with these requests. As with any standard HTTPS request, the API provider may automatically receive technical network information such as your IP address, in accordance with its own privacy policy.
+
+### b. Subscriptions & Payments (RevenueCat & App Stores)
+In-app subscriptions (Premium) are processed by **Google Play** (Android) or the **Apple App Store** (iOS) and managed through **RevenueCat** (`react-native-purchases`).
+- We do not receive or store your full credit card or payment details.
+- RevenueCat and the respective app store may process technical and transactional information needed to validate purchases and manage subscriptions, such as an anonymous app user ID, purchase history / subscription status, store receipts, and basic app/device metadata.
+- For more information on how these providers handle data, please review:
+  - RevenueCat Privacy Policy: https://www.revenuecat.com/privacy
+  - Google Privacy Policy: https://policies.google.com/privacy
+  - Apple Privacy Policy: https://www.apple.com/legal/privacy/
+
+## 6. Data Retention and Deletion
+- **Local Financial Data:** Remains on your device until you edit or delete it within the App, clear the App's storage in system settings, or uninstall the App.
+- **Subscription & Purchase Records:** Retained by Apple, Google, and RevenueCat in accordance with their respective policies and applicable legal or accounting requirements.
+- If you have questions or would like to request assistance regarding purchase-related identifiers managed by RevenueCat, contact us at **[SUPPORT_EMAIL]**.
+
+## 7. Children's Privacy
+The App is not directed to children under 13 (or the minimum age required in your jurisdiction), and we do not knowingly collect personal information from children.
+
+## 8. Your Rights & International Transfers
+Because we do not store your financial records on our servers, you maintain direct control over them on your device. Depending on your jurisdiction (for example, under the EU/EEA GDPR or similar privacy laws), you may have rights to access, correct, delete, or restrict the processing of personal data held by third-party processors such as RevenueCat, Google, or Apple. You may contact us at **[SUPPORT_EMAIL]** with any privacy-related inquiry.
+
+## 9. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time (for example, if we add new features such as optional cloud sync or change third-party services). Updates will be posted at **[PRIVACY_POLICY_URL]** with a revised "Effective Date."
+
+## 10. Contact Us
+If you have any questions about this Privacy Policy, please contact:
+**m3grey**
+Email: **[SUPPORT_EMAIL]**
