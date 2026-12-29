@@ -1,50 +1,353 @@
-# Terms of Use for Expense Tracker
+<!DOCTYPE html>
+<html lang="en" data-current-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title-en" content="Terms of Use — Expense Tracker">
+  <meta name="title-ru" content="Условия использования — Expense Tracker">
+  <meta name="description" content="Terms of Use for Expense Tracker (com.m3grey.expensetracker).">
+  <title>Terms of Use — Expense Tracker</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --note-bg: #eff6ff;
+      --note-border: #bfdbfe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090d16;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --note-bg: #172554;
+        --note-border: #1e3a8a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav a:hover, .nav a.active { color: var(--accent); }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 26px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 27px;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 19px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    p, li { color: var(--text); font-size: 15px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .meta-line {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .note {
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--text);
+      margin: 14px 0 18px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    html[data-current-lang="en"] [data-lang="ru"],
+    html[data-current-lang="ru"] [data-lang="en"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <nav class="nav" aria-label="Navigation">
+        <a data-doc-link="./index.html" href="./index.html">Expense Tracker</a>
+        <a data-doc-link="./privacy.html" href="./privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="ru">Приватность</span>
+        </a>
+        <a class="active" data-doc-link="./terms.html" href="./terms.html">
+          <span data-lang="en">Terms</span>
+          <span data-lang="ru">Условия</span>
+        </a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </header>
 
-**Effective Date:** December 29, 2026
-**App:** Expense Tracker (`com.m3grey.expensetracker`)
-**Developer:** m3grey
-**Contact:** [SUPPORT_EMAIL]
+    <article>
+      <!-- ENGLISH VERSION -->
+      <div data-lang="en">
+        <h1>Terms of Use for Expense Tracker</h1>
+        <p class="meta-line">
+          <strong>Effective Date:</strong> December 29, 2026 ·
+          <strong>App:</strong> Expense Tracker (<code>com.m3grey.expensetracker</code>) ·
+          <strong>Developer:</strong> [DEVELOPER_NAME] ·
+          <strong>Contact:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </p>
 
-By downloading, installing, or using Expense Tracker (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
+        <p>By downloading, installing, or using Expense Tracker (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.</p>
 
-## 1. Description of the App
-Expense Tracker is a personal, local-first expense and budget tracking tool supporting multiple accounts, currencies, recurring rules, templates, analytics, PIN/biometric UI lock, and manual JSON/CSV export. The App does not connect to banks or automatically sync transactions between devices.
+        <h2>1. Description of the App</h2>
+        <p>Expense Tracker is a personal, local-first expense and budget tracking tool supporting multiple accounts, currencies, recurring rules, quick templates, analytics, PIN/biometric UI lock, and manual JSON/CSV export. The App does not connect to banks or automatically sync records between devices.</p>
 
-## 2. Not Financial, Tax, or Legal Advice
-All calculations, budgets, forecasts, reports, and currency conversions inside the App are provided for **informational and personal record-keeping purposes only**. They do not constitute financial, investment, accounting, tax, or legal advice. You are solely responsible for verifying important financial figures and decisions.
+        <h2>2. Not Financial, Tax, or Legal Advice</h2>
+        <p>All calculations, budgets, forecasts, charts, and currency conversions inside the App are provided strictly for <strong>informational and personal record-keeping purposes</strong>. They do not constitute financial, investment, accounting, tax, or legal advice. You remain responsible for verifying important financial figures and decisions.</p>
 
-## 3. Exchange Rates Disclaimer
-Automatic exchange rates are retrieved from a third-party provider (`open.er-api.com`), cached locally on your device, and may fall back to previously cached or built-in reference rates when offline or unavailable. Rates may differ from actual bank, card, or market conversion rates and do not automatically include bank fees or spreads. You can review and manually override conversion rates or account-currency amounts where supported by the App.
+        <h2>3. Exchange Rates Disclaimer</h2>
+        <p>Automatic exchange rates are fetched from a third-party provider (<code>open.er-api.com</code>), cached locally on your device, and may fall back to previously cached or built-in reference rates when offline or unavailable. Rates may differ from actual bank, card, or market conversion rates and do not automatically include bank commissions or spreads. Where supported, you can review and manually override conversion rates or account-currency amounts.</p>
 
-## 4. Subscriptions, Trials, and Billing
-Certain features (such as unlimited accounts, custom categories, category budgets, quick templates, recurring rules, extended analytics, and CSV export) require an active **Premium** subscription.
-- **Payment & Renewal:** Subscriptions are billed through your **Google Play** or **Apple App Store** account and automatically renew unless canceled at least 24 hours before the end of the current billing period.
-- **Free Trials:** If a free trial is offered and eligible for your account, its duration and renewal price will be displayed in the App or store checkout prior to confirmation. Any unused portion of a trial may be forfeited upon purchasing a subscription.
-- **Managing & Canceling:** You can manage or cancel your subscription at any time in your Google Play or Apple ID subscription settings. Deleting the App does **not** automatically cancel an active subscription.
-- **Refunds:** Refund requests are handled directly by Google Play or Apple in accordance with their respective store policies.
-- **Future Features:** Any features labeled as "Coming soon" (such as cloud sync or family sharing) are not part of the current subscription and may be introduced later under separate terms or plans.
+        <h2>4. Subscriptions, Trials &amp; Billing</h2>
+        <p>Certain features (such as unlimited accounts, custom categories, category budgets, quick templates, recurring rules, extended analytics, and CSV export) require an active <strong>Premium</strong> subscription.</p>
+        <ul>
+          <li><strong>Payment &amp; Auto-Renewal:</strong> Subscriptions are billed through your <strong>Google Play</strong> or <strong>Apple App Store</strong> account and automatically renew unless canceled at least 24 hours before the end of the current billing period.</li>
+          <li><strong>Free Trials:</strong> If a free trial is offered and eligible for your account, its duration and renewal price will be displayed in the App or store checkout before you confirm. Any unused portion of a free trial may be forfeited upon purchasing a subscription.</li>
+          <li><strong>Managing &amp; Canceling:</strong> You can manage or cancel your subscription at any time in your Google Play or Apple ID subscription settings. Uninstalling the App does <strong>not</strong> cancel an active subscription.</li>
+          <li><strong>Refunds:</strong> Refund requests are handled directly by Google Play or Apple under their respective store policies.</li>
+          <li><strong>Future Features:</strong> Any features labeled as "Coming soon" (such as cloud sync or family sharing) are not included in the current subscription and may be offered separately in the future under updated terms or plans.</li>
+        </ul>
 
-## 5. User Data, Backups, and Security
-Because the App operates locally without developer-hosted cloud backups:
-- You are responsible for maintaining your own backups (for example, via JSON export) and keeping your device and exported files secure.
-- Exported JSON and CSV files are unencrypted.
-- If you forget your PIN, lose your device, uninstall the App, or clear its storage without a backup, your local data may be permanently unrecoverable.
-- Your PIN locks access to the App's interface and does not constitute full database encryption.
+        <h2>5. User Data, Backups &amp; Security</h2>
+        <p>Because the App operates locally without developer-hosted cloud backups:</p>
+        <ul>
+          <li>You are responsible for keeping your own backups (for example, via JSON export) and securing your device and exported files.</li>
+          <li>Exported JSON and CSV files are unencrypted.</li>
+          <li>If you forget your PIN, lose your device, clear the App's storage, or uninstall the App without a backup, your local records may be permanently unrecoverable.</li>
+          <li>Your PIN locks access to the App's interface and does not provide app-level database encryption.</li>
+        </ul>
 
-## 6. Acceptable Use & Intellectual Property
-The App, its design, code, interface elements, and branding remain the property of [DEVELOPER_NAME] or its licensors. You are granted a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes. You may not reverse engineer, copy, resell, redistribute, or exploit the App in violation of applicable law or store rules.
+        <h2>6. Acceptable Use &amp; Intellectual Property</h2>
+        <p>The App, its design, code, interface elements, and branding remain the property of [DEVELOPER_NAME] or its licensors. You receive a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes. You may not reverse engineer, copy, resell, redistribute, or exploit the App contrary to applicable law or app store rules.</p>
 
-## 7. Disclaimer of Warranties
-The App is provided "AS IS" and "AS AVAILABLE," without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, uninterrupted availability, or error-free calculations.
+        <h2>7. Disclaimer of Warranties</h2>
+        <p>To the extent permitted by applicable law, the App is provided "AS IS" and "AS AVAILABLE," without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, uninterrupted operation, or error-free calculations.</p>
 
-## 8. Limitation of Liability
-To the maximum extent permitted by applicable law, m3grey shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for loss of data, profits, or financial decisions arising from your use of (or inability to use) the App.
+        <h2>8. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by applicable law, [DEVELOPER_NAME] shall not be liable for indirect, incidental, special, consequential, or punitive damages, or for loss of data, profits, or financial decisions arising from your use of or inability to use the App. Nothing in these Terms limits mandatory consumer rights that cannot be waived under applicable law (including EU/EEA consumer protection laws).</p>
 
-## 9. Changes to the App and Terms
-We may modify or discontinue features of the App and update these Terms from time to time. Continued use of the App after updated Terms are posted at **[TERMS_OF_USE_URL]** constitutes acceptance of the revised Terms.
+        <h2>9. Changes to the App &amp; Terms</h2>
+        <p>We may update or modify features of the App and revise these Terms from time to time. Continued use of the App after revised Terms are posted at <code>[TERMS_OF_USE_URL]</code> constitutes acceptance of the updated Terms.</p>
 
-## 10. Governing Law
-These Terms are governed by the laws of **[COUNTRY_OR_JURISDICTION]**, without regard to conflict-of-law principles, except where mandatory local consumer protection laws apply.
+        <h2>10. Governing Law &amp; Privacy</h2>
+        <p>These Terms are governed by the laws of <strong>[COUNTRY_OR_JURISDICTION]</strong>, without regard to conflict-of-law principles, except where mandatory consumer protection laws in your country of residence apply. Please also review our <a data-doc-link="./privacy.html" href="./privacy.html">Privacy Policy</a>.</p>
 
-## 11. Contact
-For support or legal inquiries, contact **m3grey** at **[SUPPORT_EMAIL]**.
+        <h2>11. Contact</h2>
+        <p>[DEVELOPER_NAME]<br>Email: <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a></p>
+      </div>
+
+      <!-- RUSSIAN VERSION -->
+      <div data-lang="ru">
+        <h1>Условия использования Expense Tracker</h1>
+        <p class="meta-line">
+          <strong>Дата вступления в силу:</strong> 29 декабря 2026 г. ·
+          <strong>Приложение:</strong> Expense Tracker (<code>com.m3grey.expensetracker</code>) ·
+          <strong>Разработчик:</strong> [DEVELOPER_NAME] ·
+          <strong>Контакты:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </p>
+
+        <div class="note">
+          Русская версия приведена для вашего удобства. В случае любых расхождений между текстами приоритет имеет английская версия документа.
+        </div>
+
+        <p>Скачивая, устанавливая или используя Expense Tracker («Приложение»), вы соглашаетесь с настоящими Условиями использования («Условия»). Если вы не согласны с ними, не используйте Приложение.</p>
+
+        <h2>1. Описание приложения</h2>
+        <p>Expense Tracker — личный локальный инструмент для учёта расходов, доходов и бюджетов с поддержкой нескольких счетов и валют, регулярных операций, шаблонов быстрого ввода, аналитики, PIN-/биометрической блокировки интерфейса и ручного экспорта JSON/CSV. Приложение не подключается к банкам и не синхронизирует операции автоматически между устройствами.</p>
+
+        <h2>2. Не является финансовой, налоговой или юридической консультацией</h2>
+        <p>Все расчёты, бюджеты, прогнозы, графики и конвертации валют в Приложении предназначены исключительно для <strong>информационного и личного учёта</strong>. Они не являются финансовой, инвестиционной, бухгалтерской, налоговой или юридической консультацией. Вы самостоятельно несёте ответственность за проверку важных сумм и принятие финансовых решений.</p>
+
+        <h2>3. Оговорка о курсах валют</h2>
+        <p>Автоматические курсы загружаются от стороннего провайдера (<code>open.er-api.com</code>), кэшируются локально на устройстве и при отсутствии сети или сбоях могут заменяться ранее кэшированными либо встроенными справочными курсами. Они могут отличаться от фактических банковских или рыночных курсов и не учитывают автоматически комиссии или спред банка. Там, где это поддерживается, вы можете вручную изменить курс или фактическую сумму в валюте счёта.</p>
+
+        <h2>4. Подписки, пробные периоды и оплата</h2>
+        <p>Часть функций (неограниченные счета, пользовательские категории, лимиты по категориям, шаблоны, регулярные операции, расширенная аналитика и экспорт CSV) требует активной подписки <strong>Premium</strong>.</p>
+        <ul>
+          <li><strong>Оплата и автопродление:</strong> подписка оплачивается через аккаунт <strong>Google Play</strong> или <strong>Apple App Store</strong> и продлевается автоматически, если не отменить её минимум за 24 часа до окончания текущего расчётного периода.</li>
+          <li><strong>Пробные периоды:</strong> если для вашего аккаунта доступен бесплатный пробный период, его длительность и стоимость продления показываются в Приложении или на экране оплаты магазина до подтверждения. Неиспользованная часть пробного периода может сгореть при оформлении подписки.</li>
+          <li><strong>Управление и отмена:</strong> управлять подпиской или отменить её можно в любое время в настройках подписок Google Play или Apple ID. Удаление Приложения <strong>не</strong> отменяет активную подписку.</li>
+          <li><strong>Возвраты:</strong> запросы на возврат средств рассматриваются непосредственно Google Play или Apple по правилам соответствующего магазина.</li>
+          <li><strong>Будущие функции:</strong> функции с пометкой «Скоро» (например, облачная синхронизация или семейный доступ) не входят в текущую подписку и могут быть предложены позже по отдельным условиям или тарифам.</li>
+        </ul>
+
+        <h2>5. Данные пользователя, бэкапы и безопасность</h2>
+        <p>Поскольку Приложение работает локально без облачных резервных копий на серверах разработчика:</p>
+        <ul>
+          <li>вы самостоятельно отвечаете за создание резервных копий (например, через экспорт JSON) и сохранность устройства и экспортированных файлов;</li>
+          <li>экспортируемые файлы JSON и CSV не зашифрованы;</li>
+          <li>если вы забудете PIN-код, потеряете устройство, очистите данные Приложения или удалите его без бэкапа, локальные записи могут быть безвозвратно утеряны;</li>
+          <li>PIN-код блокирует доступ к интерфейсу Приложения и не является полноценным шифрованием базы данных.</li>
+        </ul>
+
+        <h2>6. Допустимое использование и интеллектуальная собственность</h2>
+        <p>Приложение, его дизайн, код, элементы интерфейса и брендинг принадлежат [DEVELOPER_NAME] или его лицензиарам. Вам предоставляется ограниченная, неисключительная, непередаваемая и отзывная лицензия для личного некоммерческого использования. Запрещается выполнять обратную разработку, копировать, перепродавать, распространять или использовать Приложение с нарушением закона или правил магазинов приложений.</p>
+
+        <h2>7. Отказ от гарантий</h2>
+        <p>В пределах, допускаемых применимым правом, Приложение предоставляется «КАК ЕСТЬ» и «ПО МЕРЕ ДОСТУПНОСТИ», без каких-либо явных или подразумеваемых гарантий, включая коммерческую пригодность, пригодность для конкретной цели, бесперебойность работы и отсутствие ошибок в расчётах.</p>
+
+        <h2>8. Ограничение ответственности</h2>
+        <p>В максимальной степени, допускаемой применимым правом, [DEVELOPER_NAME] не несёт ответственности за косвенные, случайные, особые или штрафные убытки, упущенную выгоду, потерю данных или финансовые решения, связанные с использованием или невозможностью использования Приложения. Ничто в настоящих Условиях не ограничивает обязательные права потребителей, от которых нельзя отказаться по закону (включая законодательство ЕС/ЕЭЗ о защите прав потребителей).</p>
+
+        <h2>9. Изменение приложения и условий</h2>
+        <p>Мы можем обновлять функции Приложения и изменять настоящие Условия. Продолжение использования Приложения после публикации обновлённых Условий по адресу <code>[TERMS_OF_USE_URL]</code> означает согласие с новой редакцией.</p>
+
+        <h2>10. Применимое право и конфиденциальность</h2>
+        <p>К настоящим Условиям применяется право <strong>[COUNTRY_OR_JURISDICTION]</strong> без учёта коллизионных норм, если обязательные нормы о защите прав потребителей по месту вашего проживания не предусматривают иное. Также ознакомьтесь с нашей <a data-doc-link="./privacy.html" href="./privacy.html">Политикой конфиденциальности</a>.</p>
+
+        <h2>11. Контакты</h2>
+        <p>[DEVELOPER_NAME]<br>Email: <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a></p>
+      </div>
+    </article>
+
+    <footer>
+      <span data-lang="en">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+      <span data-lang="ru">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var allowed = { en: true, ru: true };
+      var storageKey = 'et_legal_lang';
+      var params = new URLSearchParams(window.location.search);
+      var paramLang = params.get('lang');
+      var saved = null;
+      try {
+        saved = window.localStorage.getItem(storageKey);
+      } catch (e) {}
+
+      function updateLinks(lang) {
+        var links = document.querySelectorAll('a[data-doc-link]');
+        for (var i = 0; i < links.length; i++) {
+          var base = links[i].getAttribute('data-doc-link');
+          links[i].setAttribute('href', lang === 'ru' ? base + '?lang=ru' : base);
+        }
+      }
+
+      function applyLang(lang, persist) {
+        var next = allowed[lang] ? lang : 'en';
+        document.documentElement.setAttribute('lang', next);
+        document.documentElement.setAttribute('data-current-lang', next);
+        var titleEl = document.querySelector('meta[name="title-' + next + '"]');
+        if (titleEl) {
+          document.title = titleEl.getAttribute('content');
+        }
+        var buttons = document.querySelectorAll('[data-set-lang]');
+        for (var i = 0; i < buttons.length; i++) {
+          var isActive = buttons[i].getAttribute('data-set-lang') === next;
+          buttons[i].setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        }
+        updateLinks(next);
+        if (persist) {
+          try {
+            window.localStorage.setItem(storageKey, next);
+          } catch (e) {}
+          try {
+            var url = new URL(window.location.href);
+            if (next === 'ru') {
+              url.searchParams.set('lang', 'ru');
+            } else {
+              url.searchParams.delete('lang');
+            }
+            window.history.replaceState(null, '', url.toString());
+          } catch (e) {}
+        }
+      }
+
+      var initial = allowed[paramLang] ? paramLang : (allowed[saved] ? saved : 'en');
+      applyLang(initial, false);
+
+      document.addEventListener('click', function (e) {
+        if (!e.target || !e.target.closest) return;
+        var btn = e.target.closest('[data-set-lang]');
+        if (!btn) return;
+        applyLang(btn.getAttribute('data-set-lang'), true);
+      });
+    })();
+  </script>
+</body>
+</html>
