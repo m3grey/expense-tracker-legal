@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-current-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title-en" content="Expense Tracker — Legal & Support">
+  <meta name="title-ru" content="Expense Tracker — Правовая информация и поддержка">
+  <meta name="description" content="Privacy Policy, Terms of Use, and support contacts for Expense Tracker.">
+  <title>Expense Tracker — Legal & Support</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --badge-bg: #ecfdf5;
+      --badge-text: #047857;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090d16;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: #172554;
+        --badge-bg: #064e3b;
+        --badge-text: #6ee7b7;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .link-card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease;
+    }
+    .link-card:hover {
+      border-color: var(--accent);
+    }
+    .link-card h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    .link-card p {
+      margin: 0;
+      font-size: 14px;
+    }
+    .meta {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta strong { color: var(--text); }
+    .meta a { color: var(--accent); }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    html[data-current-lang="en"] [data-lang="ru"],
+    html[data-current-lang="ru"] [data-lang="en"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" data-doc-link="./index.html" href="./index.html">Expense Tracker</a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div data-lang="en">
+          <span class="badge">Local-first · Multi-currency</span>
+          <h1>Legal Information &amp; Support</h1>
+          <p>Expense Tracker is a personal, local-first finance manager for multiple accounts and currencies — with no required registration, no bank connections, and no developer-hosted database for your transactions.</p>
+        </div>
+        <div data-lang="ru">
+          <span class="badge">Локальное хранение · Мультивалютность</span>
+          <h1>Правовая информация и поддержка</h1>
+          <p>Expense Tracker — личный локальный трекер финансов для нескольких счетов и валют без обязательной регистрации, банковских подключений и хранения ваших операций на серверах разработчика.</p>
+        </div>
+      </section>
+
+      <div class="grid">
+        <a class="link-card" data-doc-link="./privacy.html" href="./privacy.html">
+          <div data-lang="en">
+            <h2>Privacy Policy →</h2>
+            <p>How local data, app lock, manual backups, currency API requests, and subscriptions are handled (including GDPR disclosures).</p>
+          </div>
+          <div data-lang="ru">
+            <h2>Политика конфиденциальности →</h2>
+            <p>Как обрабатываются локальные данные, защита входа, ручные бэкапы, курсы валют и подписки (включая сведения для GDPR).</p>
+          </div>
+        </a>
+
+        <a class="link-card" data-doc-link="./terms.html" href="./terms.html">
+          <div data-lang="en">
+            <h2>Terms of Use →</h2>
+            <p>Rules for using the app, Premium subscriptions, exchange rate disclaimers, backups, and liability limitations.</p>
+          </div>
+          <div data-lang="ru">
+            <h2>Условия использования →</h2>
+            <p>Правила использования приложения, условия подписки Premium, оговорки о курсах валют, бэкапах и ограничении ответственности.</p>
+          </div>
+        </a>
+      </div>
+
+      <section class="meta">
+        <div data-lang="en">
+          <strong>App ID:</strong> <code>com.m3grey.expensetracker</code><br>
+          <strong>Developer:</strong> [DEVELOPER_NAME]<br>
+          <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </div>
+        <div data-lang="ru">
+          <strong>Идентификатор приложения:</strong> <code>com.m3grey.expensetracker</code><br>
+          <strong>Разработчик:</strong> [DEVELOPER_NAME]<br>
+          <strong>Поддержка и вопросы приватности:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span data-lang="en">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+      <span data-lang="ru">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var allowed = { en: true, ru: true };
+      var storageKey = 'et_legal_lang';
+      var params = new URLSearchParams(window.location.search);
+      var paramLang = params.get('lang');
+      var saved = null;
+      try {
+        saved = window.localStorage.getItem(storageKey);
+      } catch (e) {}
+
+      function updateLinks(lang) {
+        var links = document.querySelectorAll('a[data-doc-link]');
+        for (var i = 0; i < links.length; i++) {
+          var base = links[i].getAttribute('data-doc-link');
+          links[i].setAttribute('href', lang === 'ru' ? base + '?lang=ru' : base);
+        }
+      }
+
+      function applyLang(lang, persist) {
+        var next = allowed[lang] ? lang : 'en';
+        document.documentElement.setAttribute('lang', next);
+        document.documentElement.setAttribute('data-current-lang', next);
+        var titleEl = document.querySelector('meta[name="title-' + next + '"]');
+        if (titleEl) {
+          document.title = titleEl.getAttribute('content');
+        }
+        var buttons = document.querySelectorAll('[data-set-lang]');
+        for (var i = 0; i < buttons.length; i++) {
+          var isActive = buttons[i].getAttribute('data-set-lang') === next;
+          buttons[i].setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        }
+        updateLinks(next);
+        if (persist) {
+          try {
+            window.localStorage.setItem(storageKey, next);
+          } catch (e) {}
+          try {
+            var url = new URL(window.location.href);
+            if (next === 'ru') {
+              url.searchParams.set('lang', 'ru');
+            } else {
+              url.searchParams.delete('lang');
+            }
+            window.history.replaceState(null, '', url.toString());
+          } catch (e) {}
+        }
+      }
+
+      var initial = allowed[paramLang] ? paramLang : (allowed[saved] ? saved : 'en');
+      applyLang(initial, false);
+
+      document.addEventListener('click', function (e) {
+        if (!e.target || !e.target.closest) return;
+        var btn = e.target.closest('[data-set-lang]');
+        if (!btn) return;
+        applyLang(btn.getAttribute('data-set-lang'), true);
+      });
+    })();
+  </script>
+</body>
+</html>
