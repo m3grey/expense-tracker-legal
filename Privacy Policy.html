@@ -1,60 +1,494 @@
-# Privacy Policy for Expense Tracker
+<!DOCTYPE html>
+<html lang="en" data-current-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title-en" content="Privacy Policy — Expense Tracker">
+  <meta name="title-ru" content="Политика конфиденциальности — Expense Tracker">
+  <meta name="description" content="Privacy Policy for Expense Tracker (com.m3grey.expensetracker).">
+  <title>Privacy Policy — Expense Tracker</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --note-bg: #eff6ff;
+      --note-border: #bfdbfe;
+      --th-bg: #f1f5f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090d16;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --note-bg: #172554;
+        --note-border: #1e3a8a;
+        --th-bg: #0f172a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav a:hover, .nav a.active { color: var(--accent); }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 26px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 27px;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 19px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 16px;
+    }
+    p, li { color: var(--text); font-size: 15px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .meta-line {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .note {
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--text);
+      margin: 14px 0 18px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: 0; }
+    th {
+      background: var(--th-bg);
+      font-weight: 700;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    html[data-current-lang="en"] [data-lang="ru"],
+    html[data-current-lang="ru"] [data-lang="en"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <nav class="nav" aria-label="Navigation">
+        <a data-doc-link="./index.html" href="./index.html">Expense Tracker</a>
+        <a class="active" data-doc-link="./privacy.html" href="./privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="ru">Приватность</span>
+        </a>
+        <a data-doc-link="./terms.html" href="./terms.html">
+          <span data-lang="en">Terms</span>
+          <span data-lang="ru">Условия</span>
+        </a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </header>
 
-**Effective Date:** December 29, 2026
-**App:** Expense Tracker (`com.m3grey.expensetracker`)
-**Developer:** m3grey
-**Contact:** [SUPPORT_EMAIL]
+    <article>
+      <!-- ENGLISH VERSION -->
+      <div data-lang="en">
+        <h1>Privacy Policy for Expense Tracker</h1>
+        <p class="meta-line">
+          <strong>Effective Date:</strong> December 29, 2026 ·
+          <strong>App:</strong> Expense Tracker (<code>com.m3grey.expensetracker</code>) ·
+          <strong>Controller / Developer:</strong> [DEVELOPER_NAME] ·
+          <strong>Contact:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </p>
 
-This Privacy Policy explains how [DEVELOPER_NAME] ("we", "us", or "our") handles information when you use the Expense Tracker mobile application (the "App").
+        <p>This Privacy Policy explains how [DEVELOPER_NAME] ("we", "us", or "our") handles information when you use the Expense Tracker mobile application (the "App") and this legal documentation website.</p>
 
-## 1. Local-First Design
-Expense Tracker is designed to work locally on your device without requiring registration, an account, or bank logins. We do **not** operate our own backend servers, and we do **not** collect, view, sell, or store your personal financial records (transactions, account balances, budgets, categories, recurring rules, or notes).
+        <h2>1. Local-First Design</h2>
+        <p>Expense Tracker is designed to operate locally on your device without requiring registration, a user account, or bank logins. We do <strong>not</strong> operate our own backend servers, and we do <strong>not</strong> collect, view, sell, or store your personal financial records (transactions, account balances, budgets, categories, recurring rules, or notes).</p>
 
-## 2. Information Stored Locally on Your Device
-All data you enter into the App is stored locally on your device using platform storage mechanisms:
-- **Financial & App Data:** Transactions, accounts, balances, categories, budgets, recurring rules, pinned templates, and app preferences (such as language, theme, and haptic settings) are saved locally in the App's sandboxed storage (`AsyncStorage` on mobile devices). While isolated by your operating system's app sandbox, this data is **not** separately encrypted by an app-level database key derived from your PIN.
-- **App Lock (PIN & Biometrics):** On iOS and Android, your 4-digit PIN is stored using platform-secure storage (`expo-secure-store` — Keychain / Keystore) to restrict access to the App's user interface. If a web version is used, a less secure browser-based fallback may apply. Optional biometric unlock (Face ID / fingerprint) is processed solely by your operating system; the App never reads, collects, or stores biometric data.
-- **Android Auto Backup:** On Android, system-level automatic backup (`allowBackup`) is disabled in the App configuration to keep financial records strictly local unless you manually export them.
+        <h2>2. Information Stored Locally on Your Device</h2>
+        <ul>
+          <li><strong>Financial &amp; App Data:</strong> Transactions, accounts, balances, categories, budgets, recurring rules, pinned templates, and preferences (such as language, theme, and haptic mode) are saved locally in the App's sandboxed storage (<code>AsyncStorage</code> on mobile devices). While isolated by your operating system's app sandbox, this storage is <strong>not</strong> separately encrypted with a database key derived from your PIN.</li>
+          <li><strong>App Lock (PIN &amp; Biometrics):</strong> On iOS and Android, your 4-digit PIN is stored using platform-secure storage (<code>expo-secure-store</code> — Keychain / Keystore) to restrict access to the App's interface. If a web version is used, a less secure browser-based fallback may apply. Optional biometric unlock (Face ID / fingerprint) is handled strictly by your operating system; the App never accesses or stores biometric templates.</li>
+          <li><strong>Android Auto Backup:</strong> On Android, system-level automatic backup (<code>allowBackup</code>) is disabled in the App configuration so local financial records are not automatically uploaded to Google Drive unless you manually export them.</li>
+        </ul>
 
-## 3. Device Permissions
-- **Vibration (`VIBRATE` on Android):** Used solely for optional haptic feedback when tapping controls.
-- **Face ID / Biometrics (iOS / Android):** Used only if you enable biometric unlock to open the App.
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Vibration (<code>VIBRATE</code> on Android):</strong> Used solely for optional haptic feedback on interface actions.</li>
+          <li><strong>Face ID / Biometrics (iOS / Android):</strong> Used only when you choose to enable biometric unlock.</li>
+        </ul>
 
-## 4. Manual Exports and Backups
-You may choose to export your data as a **JSON backup** or **CSV file** using your device's system share sheet.
-- Exported JSON and CSV files are **unencrypted** and contain your financial entries.
-- Export only occurs when you explicitly trigger it. Once a file is saved or shared outside the App (for example, to cloud storage, email, or messaging apps), its privacy and security depend on the destination service and your own device security.
+        <h2>4. Manual Exports and Backups</h2>
+        <p>You can manually export your data as a <strong>JSON backup</strong> or <strong>CSV file</strong> via your device's system share sheet.</p>
+        <ul>
+          <li>Exported JSON and CSV files are <strong>unencrypted</strong> and contain your financial entries.</li>
+          <li>Files are generated only when you explicitly initiate an export. Once saved or shared outside the App (for example, to cloud drives, email, or messengers), their protection depends on the destination service and your device security.</li>
+        </ul>
 
-## 5. Third-Party Services & Network Requests
-Although we do not maintain our own servers for your financial data, the App interacts with the following third-party services:
+        <h2>5. Third-Party Services, Purposes &amp; GDPR Legal Bases</h2>
+        <p>We do not perform automated decision-making or profiling producing legal or similarly significant effects. The table below summarizes each processing activity, including legal bases under Article 6(1) of the EU/EEA General Data Protection Regulation (GDPR), where applicable:</p>
 
-### a. Currency Exchange Rates (Open ER API)
-To convert currencies and display exchange rates, the App periodically requests public rate data from `open.er-api.com`. No transactions, balances, account names, or user identifiers are sent with these requests. As with any standard HTTPS request, the API provider may automatically receive technical network information such as your IP address, in accordance with its own privacy policy.
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Purpose</th>
+                <th>Categories of Data</th>
+                <th>Legal Basis (GDPR Art. 6)</th>
+                <th>Recipient / Retention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Local bookkeeping, budgets &amp; preferences</td>
+                <td>Transactions, accounts, balances, notes, categories, settings</td>
+                <td>Not collected by us (local processing to provide the App; Art. 6(1)(b))</td>
+                <td>Your device only (<code>AsyncStorage</code>); kept until deleted, cleared in OS settings, or uninstalled</td>
+              </tr>
+              <tr>
+                <td>App Lock (PIN / Biometrics)</td>
+                <td>4-digit PIN (OS secure store); OS-only biometric confirmation</td>
+                <td>Art. 6(1)(b) / Art. 6(1)(f) (interface security)</td>
+                <td>Device Keychain / Keystore; kept until disabled, changed, or uninstalled</td>
+              </tr>
+              <tr>
+                <td>Currency exchange rates (<code>open.er-api.com</code>)</td>
+                <td>No transactions, balances, or user IDs sent; standard HTTPS metadata (e.g., IP address) may be received by the provider</td>
+                <td>Legitimate interest (Art. 6(1)(f)) in displaying current exchange rates</td>
+                <td>Open ER API provider (transient request per its policy); cached rate table stored locally on device</td>
+              </tr>
+              <tr>
+                <td>Subscriptions &amp; purchase validation (RevenueCat &amp; app stores)</td>
+                <td>Anonymous app user ID, purchase history / subscription status, store receipts, basic app/device metadata (no full card details shared with us)</td>
+                <td>Contract performance (Art. 6(1)(b)); legal/accounting obligations (Art. 6(1)(c)) where applicable to stores</td>
+                <td>RevenueCat, Google Play, Apple App Store; kept while subscription is active and as needed for restores, fraud prevention, and legal/tax duties under their policies</td>
+              </tr>
+              <tr>
+                <td>Hosting these legal pages (GitHub Pages)</td>
+                <td>Standard web server logs (such as IP address, timestamp, browser header)</td>
+                <td>Legitimate interest (Art. 6(1)(f)) in securely delivering legal notices</td>
+                <td>GitHub, Inc. (retained per GitHub's Privacy Statement)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-### b. Subscriptions & Payments (RevenueCat & App Stores)
-In-app subscriptions (Premium) are processed by **Google Play** (Android) or the **Apple App Store** (iOS) and managed through **RevenueCat** (`react-native-purchases`).
-- We do not receive or store your full credit card or payment details.
-- RevenueCat and the respective app store may process technical and transactional information needed to validate purchases and manage subscriptions, such as an anonymous app user ID, purchase history / subscription status, store receipts, and basic app/device metadata.
-- For more information on how these providers handle data, please review:
-  - RevenueCat Privacy Policy: https://www.revenuecat.com/privacy
-  - Google Privacy Policy: https://policies.google.com/privacy
-  - Apple Privacy Policy: https://www.apple.com/legal/privacy/
+        <p>Relevant third-party privacy policies:</p>
+        <ul>
+          <li>RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a></li>
+          <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a></li>
+          <li>GitHub Pages: see the GitHub General Privacy Statement on GitHub's official documentation site.</li>
+        </ul>
+        <p>This legal website does not use advertising cookies or analytics trackers. It stores only a single functional preference (<code>et_legal_lang</code>) in browser local storage when you switch between English and Russian.</p>
 
-## 6. Data Retention and Deletion
-- **Local Financial Data:** Remains on your device until you edit or delete it within the App, clear the App's storage in system settings, or uninstall the App.
-- **Subscription & Purchase Records:** Retained by Apple, Google, and RevenueCat in accordance with their respective policies and applicable legal or accounting requirements.
-- If you have questions or would like to request assistance regarding purchase-related identifiers managed by RevenueCat, contact us at **[SUPPORT_EMAIL]**.
+        <h2>6. International Data Transfers</h2>
+        <p>Because our own servers do not store your financial data, transfers occur only in connection with the third-party services listed above. Providers such as RevenueCat, Google, Apple, GitHub, and the exchange-rate API provider may process technical or purchase metadata outside the EU/EEA. Where required by GDPR, those providers generally rely on applicable transfer mechanisms such as EU Standard Contractual Clauses (SCCs) or adequacy decisions (for example, the EU–U.S. Data Privacy Framework where certified), as described in their respective privacy policies.</p>
 
-## 7. Children's Privacy
-The App is not directed to children under 13 (or the minimum age required in your jurisdiction), and we do not knowingly collect personal information from children.
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local Financial Records:</strong> Stay on your device until you delete them in the App, clear the App's storage in system settings, or uninstall the App.</li>
+          <li><strong>Subscription Identifiers:</strong> Retained by Apple, Google, and RevenueCat according to their retention schedules and applicable accounting or legal obligations. For assistance with purchase-related identifiers managed via RevenueCat, email <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>.</li>
+        </ul>
 
-## 8. Your Rights & International Transfers
-Because we do not store your financial records on our servers, you maintain direct control over them on your device. Depending on your jurisdiction (for example, under the EU/EEA GDPR or similar privacy laws), you may have rights to access, correct, delete, or restrict the processing of personal data held by third-party processors such as RevenueCat, Google, or Apple. You may contact us at **[SUPPORT_EMAIL]** with any privacy-related inquiry.
+        <h2>8. Your Rights (Including GDPR Rights)</h2>
+        <p>Depending on your jurisdiction (including the EU/EEA under Articles 15–21 GDPR and similar privacy laws), you may have the right to request access to, rectification or erasure of, restriction of processing of, or objection to the processing of personal data held by third-party processors, as well as data portability where applicable. Because we do not maintain user accounts or store your financial history, most requests concerning purchase records are fulfilled directly through Apple/Google or with our assistance via RevenueCat.</p>
+        <p>If you are in the EU/EEA and believe your personal data has been handled unlawfully, you also have the right to <strong>lodge a complaint with a supervisory authority</strong> (data protection authority — DPA) in the EU Member State of your habitual residence, place of work, or place of the alleged infringement (listed on the European Data Protection Board — EDPB — website).</p>
 
-## 9. Changes to This Privacy Policy
-We may update this Privacy Policy from time to time (for example, if we add new features such as optional cloud sync or change third-party services). Updates will be posted at **[PRIVACY_POLICY_URL]** with a revised "Effective Date."
+        <h2>9. Children's Privacy</h2>
+        <p>The App is not directed to children under 13 (or the higher minimum digital consent age applicable in your country, such as 13–16 in certain EU/EEA states). We do not knowingly collect personal information from children.</p>
 
-## 10. Contact Us
-If you have any questions about this Privacy Policy, please contact:
-**m3grey**
-Email: **[SUPPORT_EMAIL]**
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time (for example, if optional cloud sync or new third-party providers are introduced). Any updates will be published at <code>[PRIVACY_POLICY_URL]</code> with a revised Effective Date.</p>
+
+        <h2>11. Contact</h2>
+        <p>[DEVELOPER_NAME]<br>Email: <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a></p>
+      </div>
+
+      <!-- RUSSIAN VERSION -->
+      <div data-lang="ru">
+        <h1>Политика конфиденциальности Expense Tracker</h1>
+        <p class="meta-line">
+          <strong>Дата вступления в силу:</strong> 29 декабря 2026 г. ·
+          <strong>Приложение:</strong> Expense Tracker (<code>com.m3grey.expensetracker</code>) ·
+          <strong>Разработчик / оператор:</strong> [DEVELOPER_NAME] ·
+          <strong>Контакты:</strong> <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>
+        </p>
+
+        <div class="note">
+          Русская версия приведена для вашего удобства. В случае любых расхождений между текстами приоритет имеет английская версия документа.
+        </div>
+
+        <p>Настоящая Политика конфиденциальности объясняет, как [DEVELOPER_NAME] («мы») обращается с информацией при использовании мобильного приложения Expense Tracker («Приложение») и настоящего сайта с правовыми документами.</p>
+
+        <h2>1. Локальная архитектура (Local-First)</h2>
+        <p>Expense Tracker работает локально на вашем устройстве без обязательной регистрации, аккаунта и банковских логинов. У нас <strong>нет</strong> собственных серверов для хранения истории операций: мы <strong>не</strong> собираем, не просматриваем, не продаём и не храним ваши личные финансовые записи (операции, остатки счетов, бюджеты, категории, регулярные правила и заметки).</p>
+
+        <h2>2. Данные, хранящиеся локально на устройстве</h2>
+        <ul>
+          <li><strong>Финансовые данные и настройки:</strong> операции, счета, балансы, категории, бюджеты, регулярные операции, шаблоны и настройки (язык, тема, тактильный отклик) сохраняются в изолированной памяти приложения (<code>AsyncStorage</code> на мобильных устройствах). Данные защищены песочницей ОС, однако <strong>не</strong> шифруются отдельным ключом базы данных на основе вашего PIN-кода.</li>
+          <li><strong>Защита входа (PIN и биометрия):</strong> на iOS и Android 4-значный PIN хранится в защищённом системном хранилище (<code>expo-secure-store</code> — Keychain / Keystore) и служит для блокировки интерфейса. В веб-версии может использоваться менее защищённый браузерный fallback. Биометрия (Face ID / отпечаток пальца) обрабатывается исключительно операционной системой; Приложение не считывает и не хранит биометрические данные.</li>
+          <li><strong>Авторезервирование Android:</strong> в конфигурации Android отключено системное автоматическое резервное копирование (<code>allowBackup: false</code>), чтобы локальные финансовые данные не выгружались автоматически в Google Drive без вашего явного экспорта.</li>
+        </ul>
+
+        <h2>3. Разрешения устройства</h2>
+        <ul>
+          <li><strong>Вибрация (<code>VIBRATE</code> на Android):</strong> используется только для тактильного отклика при нажатиях.</li>
+          <li><strong>Face ID / Биометрия (iOS / Android):</strong> используется только при включённой пользователем разблокировке по биометрии.</li>
+        </ul>
+
+        <h2>4. Ручной экспорт и резервные копии</h2>
+        <p>Вы можете вручную выгрузить данные в виде <strong>JSON-бэкапа</strong> или <strong>CSV-файла</strong> через системное меню «Поделиться».</p>
+        <ul>
+          <li>Экспортируемые файлы JSON и CSV <strong>не зашифрованы</strong> и содержат ваши финансовые записи.</li>
+          <li>Экспорт выполняется только по вашему явному действию. После сохранения или передачи файла за пределы Приложения (например, в облачный диск, почту или мессенджер) его безопасность зависит от выбранного сервиса и защиты вашего устройства.</li>
+        </ul>
+
+        <h2>5. Сторонние сервисы, цели и правовые основания (включая GDPR)</h2>
+        <p>Мы не осуществляем автоматизированное принятие решений или профилирование с юридическими или аналогичными значимыми последствиями. Ниже перечислены все процессы обработки и применимые правовые основания по ст. 6(1) GDPR (ЕС/ЕЭЗ):</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Цель обработки</th>
+                <th>Категории данных</th>
+                <th>Правовое основание (ст. 6 GDPR)</th>
+                <th>Получатель / срок хранения</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Локальный учёт финансов, бюджеты и настройки</td>
+                <td>Операции, счета, балансы, заметки, категории, параметры</td>
+                <td>Не собираются нами (локальная обработка для работы Приложения; ст. 6(1)(b))</td>
+                <td>Только ваше устройство (<code>AsyncStorage</code>); до удаления в Приложении, очистки данных или удаления Приложения</td>
+              </tr>
+              <tr>
+                <td>Блокировка входа (PIN / биометрия)</td>
+                <td>4-значный PIN (системное хранилище); подтверждение ОС</td>
+                <td>Ст. 6(1)(b) / ст. 6(1)(f) (защита интерфейса)</td>
+                <td>Keychain / Keystore устройства; до отключения, смены или удаления Приложения</td>
+              </tr>
+              <tr>
+                <td>Курсы валют (<code>open.er-api.com</code>)</td>
+                <td>Операции, балансы и ID пользователя не передаются; провайдер может видеть стандартные метаданные HTTPS (например, IP-адрес)</td>
+                <td>Законный интерес (ст. 6(1)(f)) в обновлении курсов валют</td>
+                <td>Провайдер Open ER API (разовый запрос по его политике); кэш курсов хранится локально</td>
+              </tr>
+              <tr>
+                <td>Подписки и проверка покупок (RevenueCat и магазины)</td>
+                <td>Анонимный App User ID, история покупок / статус подписки, чеки магазина, базовые метаданные устройства/приложения (реквизиты карты нам не передаются)</td>
+                <td>Исполнение договора (ст. 6(1)(b)); правовые и налоговые обязанности (ст. 6(1)(c)) для магазинов</td>
+                <td>RevenueCat, Google Play, Apple App Store; на период действия подписки и далее в объёме, нужном для восстановления покупок, защиты от мошенничества и требований закона</td>
+              </tr>
+              <tr>
+                <td>Хостинг этой страницы (GitHub Pages)</td>
+                <td>Стандартные журналы веб-сервера (IP-адрес, время запроса, заголовок браузера)</td>
+                <td>Законный интерес (ст. 6(1)(f)) в безопасной публикации правовых документов</td>
+                <td>GitHub, Inc. (по правилам Политики конфиденциальности GitHub)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Политики конфиденциальности сторонних сервисов:</p>
+        <ul>
+          <li>RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a></li>
+          <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+          <li>Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a></li>
+          <li>GitHub Pages: см. GitHub General Privacy Statement на официальном сайте документации GitHub.</li>
+        </ul>
+        <p>Этот сайт не использует рекламные cookie и аналитические трекеры. В локальном хранилище браузера сохраняется только технический параметр выбранного языка (<code>et_legal_lang</code>) при переключении EN / RU.</p>
+
+        <h2>6. Трансграничная передача данных</h2>
+        <p>Мы не пересылаем ваши финансовые записи на собственные серверы. Сторонние провайдеры (RevenueCat, Google, Apple, GitHub и сервис курсов валют) могут обрабатывать технические данные или метаданные покупок за пределами ЕС/ЕЭЗ. Когда это требуется по GDPR, такие провайдеры обычно используют допустимые механизмы передачи, например стандартные договорные оговорки ЕС (SCC) или решения о достаточности (включая EU–U.S. Data Privacy Framework при наличии сертификации), как описано в их политиках.</p>
+
+        <h2>7. Хранение и удаление данных</h2>
+        <ul>
+          <li><strong>Локальные финансовые данные:</strong> хранятся на вашем устройстве до их удаления в Приложении, очистки данных Приложения в настройках ОС или удаления самого Приложения.</li>
+          <li><strong>Идентификаторы подписок:</strong> хранятся Apple, Google и RevenueCat согласно их срокам и требованиям законодательства. По вопросам, связанным с идентификаторами покупок в RevenueCat, пишите на <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>.</li>
+        </ul>
+
+        <h2>8. Ваши права (включая права по GDPR)</h2>
+        <p>В зависимости от вашей юрисдикции (включая ЕС/ЕЭЗ по ст. 15–21 GDPR) вы можете иметь право на доступ, исправление, удаление, ограничение обработки, возражение против обработки и переносимость данных, обрабатываемых сторонними провайдерами. Поскольку аккаунтов в Приложении нет, большинство запросов по покупкам решаются через настройки Apple/Google либо с нашим содействием по запросу в RevenueCat.</p>
+        <p>Если вы находитесь в ЕС/ЕЭЗ и считаете, что обработка ваших данных нарушает закон, вы также имеете право <strong>подать жалобу в надзорный орган по защите данных (DPA)</strong> в стране вашего проживания, работы или предполагаемого нарушения (список органов доступен на сайте Европейского совета по защите данных — EDPB).</p>
+
+        <h2>9. Конфиденциальность детей</h2>
+        <p>Приложение не предназначено для детей младше 13 лет (либо более высокого минимального возраста согласия, действующего в вашей стране, например 13–16 лет в ряде стран ЕС/ЕЭЗ). Мы сознательно не собираем персональные данные детей.</p>
+
+        <h2>10. Изменения политики</h2>
+        <p>Мы можем периодически обновлять настоящую Политику (например, при добавлении необязательной облачной синхронизации или смене провайдеров). Актуальная версия всегда публикуется по адресу <code>[PRIVACY_POLICY_URL]</code> с обновлённой датой вступления в силу.</p>
+
+        <h2>11. Контакты</h2>
+        <p>[DEVELOPER_NAME]<br>Email: <a href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a></p>
+      </div>
+    </article>
+
+    <footer>
+      <span data-lang="en">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+      <span data-lang="ru">© 2026 [DEVELOPER_NAME]. Expense Tracker.</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var allowed = { en: true, ru: true };
+      var storageKey = 'et_legal_lang';
+      var params = new URLSearchParams(window.location.search);
+      var paramLang = params.get('lang');
+      var saved = null;
+      try {
+        saved = window.localStorage.getItem(storageKey);
+      } catch (e) {}
+
+      function updateLinks(lang) {
+        var links = document.querySelectorAll('a[data-doc-link]');
+        for (var i = 0; i < links.length; i++) {
+          var base = links[i].getAttribute('data-doc-link');
+          links[i].setAttribute('href', lang === 'ru' ? base + '?lang=ru' : base);
+        }
+      }
+
+      function applyLang(lang, persist) {
+        var next = allowed[lang] ? lang : 'en';
+        document.documentElement.setAttribute('lang', next);
+        document.documentElement.setAttribute('data-current-lang', next);
+        var titleEl = document.querySelector('meta[name="title-' + next + '"]');
+        if (titleEl) {
+          document.title = titleEl.getAttribute('content');
+        }
+        var buttons = document.querySelectorAll('[data-set-lang]');
+        for (var i = 0; i < buttons.length; i++) {
+          var isActive = buttons[i].getAttribute('data-set-lang') === next;
+          buttons[i].setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        }
+        updateLinks(next);
+        if (persist) {
+          try {
+            window.localStorage.setItem(storageKey, next);
+          } catch (e) {}
+          try {
+            var url = new URL(window.location.href);
+            if (next === 'ru') {
+              url.searchParams.set('lang', 'ru');
+            } else {
+              url.searchParams.delete('lang');
+            }
+            window.history.replaceState(null, '', url.toString());
+          } catch (e) {}
+        }
+      }
+
+      var initial = allowed[paramLang] ? paramLang : (allowed[saved] ? saved : 'en');
+      applyLang(initial, false);
+
+      document.addEventListener('click', function (e) {
+        if (!e.target || !e.target.closest) return;
+        var btn = e.target.closest('[data-set-lang]');
+        if (!btn) return;
+        applyLang(btn.getAttribute('data-set-lang'), true);
+      });
+    })();
+  </script>
+</body>
+</html>
